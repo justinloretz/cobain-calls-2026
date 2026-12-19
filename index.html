@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; font-src data:; script-src 'unsafe-inline'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; font-src data:; img-src 'self' data:; script-src 'unsafe-inline'; base-uri 'none'">
 <title>Cobain — 2026 performance</title>
 <style>
 @font-face {
@@ -162,6 +162,9 @@ table,.log td:nth-child(4),.log td:nth-child(6),.log td:nth-child(7),.results td
  .hero{padding-block:24px}
 }
 @media print{.num{font-weight:555}#print h1{letter-spacing:-.036em}#print table{font-size:10pt}#print .fig{font-size:11px}}
+.brand{gap:9px}
+.brand .logo-img{width:48px;height:48px;object-fit:contain;display:block;flex:none;margin-left:-5px}
+@media(max-width:760px){.brand .logo-img{width:40px;height:40px;margin-left:-3px}}
 </style><script id="font-licenses" type="text/plain">
 HankenGrotesk
 Copyright 2021 The Hanken Grotesk Project Authors (https://github.com/marcologous/hanken-grotesk)
@@ -452,7 +455,7 @@ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 </script></head><body>
 <header><div class="wrap bar">
-<a class="brand" href="#overview" aria-label="Cobain overview"><svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true"><g stroke="currentColor" stroke-width="4.3"><path d="M32 11a15 15 0 1 0 0 14"/><path d="M27 14a9 9 0 1 0 0 8"/></g><circle cx="19" cy="18" r="3.2" fill="currentColor"/></svg>Cobain</a>
+<a class="brand" href="#overview" aria-label="Cobain overview"><img class="logo-img" src="logo.jpeg" alt="Cobain">Cobain</a>
 <nav aria-label="Main"><a href="#overview">Overview</a><a href="#review">Review<span class="navdot"></span></a><a href="#trades">Trade log</a><a href="#method">Method</a></nav>
 <div class="actions"><button data-edit="model" class="simple" aria-label="Adjust model"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h4m4 0h10M3 17h10m4 0h4"/><circle cx="9" cy="7" r="2.5"/><circle cx="15" cy="17" r="2.5"/></svg><span>Adjust model</span></button>
 <div class="menu"><button id="export" class="dark" aria-expanded="false" aria-controls="menu">Export <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
